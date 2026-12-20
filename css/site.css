@@ -293,6 +293,9 @@ body.menu .mm a{opacity:1;transform:none}
 .mmf{margin:28px 0;color:#C4DAD3;font-size:14px}
 @media(max-width:900px){.burger{display:block}nav.top .cta{display:none}}
 body.menu{overflow:hidden}
+footer .sl{text-align:center;padding:0 0 14px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase}
+footer .sl a{display:inline;margin:0;color:rgba(196,218,211,.45);text-decoration:none;transition:color .3s}
+footer .sl a:hover{color:var(--mint);transform:none}
 #wp{position:fixed;inset:0;z-index:95;pointer-events:none;display:grid;place-items:center}
 #wp:before{content:"";position:absolute;inset:0;background:var(--night);transform-origin:50% 0;transform:scaleY(0);transition:transform .6s cubic-bezier(.8,0,.2,1)}
 #wp i{position:relative;width:46px;height:46px;border:2px solid rgba(31,191,143,.25);border-top-color:var(--mint);border-radius:50%;opacity:0;transition:opacity .2s;animation:spin .8s linear infinite}
